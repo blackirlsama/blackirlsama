@@ -24,7 +24,28 @@
 
 ### 🛠️ Open Source Contributions
 
-- `wecom-cli` ->  [ **[wecom-cli](https://github.com/WecomTeam/wecom-cli)** ] 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a> · 1 merged PR</strong>
+      <p>Preserved literal cell text and bare URLs in Markdown exports.</p>
+      <a href="https://github.com/bytedance/deer-flow/pull/9108">View merged PR →</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a> · 3 open PRs</strong>
+      <p>Headless output truncation, ACP tool rejection reasons, and archived side-task tabs.</p>
+      <a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Ablackirlsama">View open PRs →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/WecomTeam/wecom-cli">WeCom CLI</a></strong>
+      <p>Command-line tooling for WeCom.</p>
+      <a href="https://github.com/WecomTeam/wecom-cli">View project →</a>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 ### 🤖 Competition Experience
 - `RoboMaster` : `PeiYang Robot · Vision Team`

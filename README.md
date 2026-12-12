@@ -39,7 +39,6 @@
     <td width="50%" valign="top">
       <strong><a href="https://github.com/WecomTeam/wecom-cli">WeCom CLI</a></strong>
       <p>Command-line tooling for WeCom.</p>
-      <a href="https://github.com/WecomTeam/wecom-cli">View project →</a>
     </td>
     <td width="50%"></td>
   </tr>

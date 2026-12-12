@@ -27,14 +27,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a> · 1 merged PR</strong>
-      <p>Preserved literal cell text and bare URLs in Markdown exports.</p>
-      <a href="https://github.com/bytedance/deer-flow/pull/9108">View merged PR →</a>
+      <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a> · 2 merged PRs · 1 open PR</strong>
+      <ul>
+        <li><a href="https://github.com/bytedance/deer-flow/pull/9142">#9142</a> Cross-Gateway cancellation tests</li>
+        <li><a href="https://github.com/bytedance/deer-flow/pull/9108">#9108</a> Markdown export fixes</li>
+        <li><a href="https://github.com/bytedance/deer-flow/pull/9141">#9141</a> PVC mounts for thread skills (open)</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a> · 3 open PRs</strong>
-      <p>Headless output truncation, ACP tool rejection reasons, and archived side-task tabs.</p>
-      <a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Ablackirlsama">View open PRs →</a>
+      <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a> · 4 open PRs</strong>
+      <ul>
+        <li><a href="https://github.com/QwenLM/qwen-code/pull/19924">#19924</a> Workspace session handover</li>
+        <li><a href="https://github.com/QwenLM/qwen-code/pull/19816">#19816</a> ACP tool rejection reasons</li>
+        <li><a href="https://github.com/QwenLM/qwen-code/pull/19788">#19788</a> Archived tab cleanup on reload</li>
+        <li><a href="https://github.com/QwenLM/qwen-code/pull/19785">#19785</a> Headless output truncation reporting</li>
+      </ul>
     </td>
   </tr>
   <tr>

@@ -27,21 +27,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a> · 2 merged PRs · 1 open PR</strong>
-      <ul>
-        <li><a href="https://github.com/bytedance/deer-flow/pull/9142">#9142</a> Cross-Gateway cancellation tests</li>
-        <li><a href="https://github.com/bytedance/deer-flow/pull/9108">#9108</a> Markdown export fixes</li>
-        <li><a href="https://github.com/bytedance/deer-flow/pull/9141">#9141</a> PVC mounts for thread skills (open)</li>
-      </ul>
+      <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></strong>
+      <p>An open-source framework for coordinating AI agents to research topics, write code, and complete complex tasks.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a> · 4 open PRs</strong>
-      <ul>
-        <li><a href="https://github.com/QwenLM/qwen-code/pull/19924">#19924</a> Workspace session handover</li>
-        <li><a href="https://github.com/QwenLM/qwen-code/pull/19816">#19816</a> ACP tool rejection reasons</li>
-        <li><a href="https://github.com/QwenLM/qwen-code/pull/19788">#19788</a> Archived tab cleanup on reload</li>
-        <li><a href="https://github.com/QwenLM/qwen-code/pull/19785">#19785</a> Headless output truncation reporting</li>
-      </ul>
+      <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></strong>
+      <p>An open-source AI coding assistant that helps developers explore codebases, edit files, and run tests from the terminal.</p>
     </td>
   </tr>
   <tr>

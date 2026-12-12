@@ -27,11 +27,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></strong>
+      <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a> · 2 merged PRs · 1 open PR</strong>
       <p>An open-source framework for coordinating AI agents to research topics, write code, and complete complex tasks.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></strong>
+      <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a> · 0 merged PRs · 4 open PRs</strong>
       <p>An open-source AI coding assistant that helps developers explore codebases, edit files, and run tests from the terminal.</p>
     </td>
   </tr>

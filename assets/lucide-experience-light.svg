@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="26" viewBox="0 0 364 26">
+  <title>Internship Experience</title>
+  <!-- Lucide 0.468.0: briefcase-business, see lucide-LICENSE.txt -->
+  <g transform="translate(0 3) scale(.833333)" stroke="#446278" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 12h.01" />
+  <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+  <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+  <rect width="20" height="14" x="2" y="6" rx="2" />
+  </g>
+  <text x="32" y="20" fill="#243849" font-family="Georgia, serif" font-size="20" font-weight="bold">Internship Experience</text>
+</svg>

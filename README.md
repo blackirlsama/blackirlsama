@@ -10,7 +10,7 @@
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/bio-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/bio-dark.svg"><img width="410" align="absmiddle" src="./assets/bio-light.svg" alt="Tianjin University · Software Engineering · Class of 2028 · Guangzhou, China"></picture>
 </p>
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/title-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/title-experience-dark.svg"><img src="./assets/title-experience-light.svg" width="364" align="absmiddle" alt="Internship Experience"></picture>
+## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-experience-dark.svg"><img src="./assets/lucide-experience-light.svg" width="364" align="absmiddle" alt="Internship Experience"></picture>
 
 <img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="50%" alt="Profile views">
 
@@ -23,7 +23,7 @@
 <img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/beijing-dark.svg"><img src="./assets/beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
 　　&nbsp;TikTok Social Inbox Backend
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/title-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/title-open-source-dark.svg"><img src="./assets/title-open-source-light.svg" width="364" align="absmiddle" alt="Open Source Contributions"></picture>
+## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-open-source-dark.svg"><img src="./assets/lucide-open-source-light.svg" width="364" align="absmiddle" alt="Open Source Contributions"></picture>
 
 <img src="./DockerLogo.png" align="right" width="15%" alt="Docker">
 <img src="./IntellijLogo.png" align="right" width="15%" alt="IntelliJ IDEA">

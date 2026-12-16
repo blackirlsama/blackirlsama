@@ -1,12 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/coastal-name-day.jpg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/coastal-name-night.jpg">
-  <img width="100%" src="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/coastal-name-day.jpg" alt="Hanarokusho · 花緑青">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/horizon-day.jpg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/horizon-night.jpg">
+  <img width="100%" src="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/horizon-day.jpg" alt="Hanarokusho · 花緑青">
 </picture>
 
 <p align="center">
-  Tianjin University · Software Engineering · Class of 2028<br>
-  Guangzhou, China
+  <img src="./assets/campus.svg" width="18" height="21" align="absmiddle" alt=""> <strong>Tianjin&nbsp;University</strong> · Software&nbsp;Engineering · Class&nbsp;of&nbsp;2028　<img src="./assets/place.svg" width="18" height="21" align="absmiddle" alt=""> Guangzhou,&nbsp;China
 </p>
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-dark.svg"><img src="./assets/experience-light.svg" width="198" height="32" alt="Experience"></picture>

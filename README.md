@@ -35,15 +35,15 @@
 
 <img src="./assets/row-wecom-color.svg" width="26" height="26" align="absmiddle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
 
+<p align="left">
+  <a href="mailto:799243133@qq.com"><img src="https://img.shields.io/badge/799243133%40qq.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a> <a href="https://leetcode.cn/u/cheng-zi-re/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetCode&amp;logoColor=white" alt="LeetCode"></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/output/github-contribution-grid-snake.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/output/github-contribution-grid-snake-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/output/github-contribution-grid-snake.svg" alt="Contribution snake">
 </picture>
-
-<p align="left">
-  <a href="mailto:799243133@qq.com"><img src="https://img.shields.io/badge/799243133%40qq.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a> <a href="https://leetcode.cn/u/cheng-zi-re/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetCode&amp;logoColor=white" alt="LeetCode"></a>
-</p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/footer-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/footer-dark.svg"><img src="./assets/footer-light.svg" width="250" height="28" alt="Somewhere beyond the sea."></picture></p>
 

@@ -1,8 +1,8 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/horizon-day.jpg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/horizon-night.jpg">
-  <img width="100%" src="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/horizon-day.jpg" alt="Hanarokusho · 花緑青">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/watercolor-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/watercolor-night.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/watercolor-day.svg" alt="Hanarokusho · 花緑青">
 </picture>
 </p>
 

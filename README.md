@@ -8,7 +8,7 @@
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/bio-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/bio-dark.svg"><img width="410" src="./assets/bio-light.svg" alt="Tianjin University · Software Engineering · Class of 2028 · Guangzhou, China"></picture>
 </p>
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/heading-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/heading-experience-dark.svg"><img src="./assets/heading-experience-light.svg" width="190" height="26" align="absmiddle" alt="Internships"></picture>
+## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-dark.svg"><img src="./assets/title-experience-light.svg" width="364" align="absmiddle" alt="Internship Experience"></picture>
 
 <img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="40%" alt="Profile views">
 
@@ -18,7 +18,7 @@
 
 <img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**　TikTok Social Inbox Backend
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/heading-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/heading-open-source-dark.svg"><img src="./assets/heading-open-source-light.svg" width="190" height="26" align="absmiddle" alt="Open Source"></picture>
+## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-open-source-dark.svg"><img src="./assets/title-open-source-light.svg" width="364" align="absmiddle" alt="Open Source Contributions"></picture>
 
 <img src="./DockerLogo.png" align="right" width="9%" alt="Docker">
 <img src="./IntellijLogo.png" align="right" width="9%" alt="IntelliJ IDEA">

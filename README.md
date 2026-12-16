@@ -18,8 +18,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/tiktok-dark.svg"><img src="./assets/bytedance.svg" width="22" height="22" align="middle" alt=""></picture> **ByteDance**　TikTok Social Inbox Backend
 
-<img src="./assets/robot.svg" width="22" height="22" align="middle" alt=""> **RoboMaster**　PeiYang Robot · Vision Team
-
 ## Open Source
 
 <img src="./assets/deer.svg" width="22" height="22" align="middle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework · 2 merged PRs · 1 open PR

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="26" viewBox="0 0 190 26">
+  <title>Open Source</title>
+  <g transform="translate(1 1)" stroke="#24768b" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="5" cy="5" r="2.6"/><circle cx="5" cy="19" r="2.6"/><circle cx="18" cy="6" r="2.6"/><path d="M5 8v8m0 0c1-6 13 0 13-7"/></g>
+  <text x="34" y="20" fill="#243849" font-family="Georgia, serif" font-size="20" font-weight="bold">Open Source</text>
+</svg>

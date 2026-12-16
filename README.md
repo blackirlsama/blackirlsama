@@ -6,7 +6,7 @@
   </p>
   <p>
     <code>🐼 Born 2006.09</code>
-    <code>📍 Now Base in GuangZhou.</code>
+    <code>📍 Based in Guangzhou.</code>
   </p>
 </div>
 

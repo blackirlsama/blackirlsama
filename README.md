@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coast-night.jpeg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coast-day.jpeg">
+  <img src="./assets/coast-day.jpeg" width="100%" alt="A girl beside a seaside railway station, overlooking the ocean">
+</picture>
+
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=I'm+Hanarokusho,+Agent/Backend+Engineer" alt="Hi"/>
   <p>

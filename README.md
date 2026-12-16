@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/signature-night.jpg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/signature-day.jpg">
-  <img src="./assets/signature-day.jpg" width="100%" alt="Hanarokusho · 花緑青 — Building agents, exploring the unknown.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/signature-night.jpg">
+  <img width="100%" src="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/signature-day.jpg" alt="Hanarokusho · 花緑青 — Building agents, exploring the unknown.">
 </picture>
 
 <h3 align="center">Backend Engineer · AI Agent Developer</h3>
@@ -10,13 +10,17 @@
   Guangzhou, China
 </p>
 
+<p align="center">
+  <img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" width="260" alt="Profile views">
+</p>
+
 ## Experience
 
-<img src="./assets/tencent.svg" width="22" height="22" align="middle" alt=""> **Tencent**　Weixin Group · WeCom Agent
+<img src="./assets/wecom-color.svg" width="22" height="22" align="middle" alt=""> **Tencent**　Weixin Group · WeCom Agent
 
-<img src="./assets/kuaishou.svg" width="22" height="22" align="middle" alt=""> **Kuaishou**　Commercial Performance Marketing Agent
+<img src="./assets/kwai-orange.svg" width="22" height="22" align="middle" alt=""> **Kuaishou**　Commercial Performance Marketing Agent
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/tiktok-dark.svg"><img src="./assets/bytedance.svg" width="22" height="22" align="middle" alt=""></picture> **ByteDance**　TikTok Social Inbox Backend
+<img src="./assets/tiktok-color.svg" width="22" height="22" align="middle" alt=""> **ByteDance**　TikTok Social Inbox Backend
 
 ## Open Source
 
@@ -24,9 +28,13 @@
 
 <img src="./assets/qwen.svg" width="22" height="22" align="middle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal · 4 open PRs
 
-<img src="./assets/wecom.svg" width="22" height="22" align="middle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
+<img src="./assets/wecom-color.svg" width="22" height="22" align="middle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
 
 ## Tech Stack
+
+<p align="center">
+  <img src="./VSCode.png" width="94" alt="Visual Studio Code"> <img src="./IntellijLogo.png" width="94" alt="IntelliJ IDEA"> <img src="./DockerLogo.png" width="94" alt="Docker">
+</p>
 
 **Languages**　Java · Go · C++
 
@@ -37,5 +45,11 @@
 <p align="center">
   <a href="mailto:799243133@qq.com">Email</a>　·　<a href="https://leetcode.cn/u/cheng-zi-re/">LeetCode</a>
 </p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/blackirlsama/blackirlsama/output/github-contribution-grid-snake.svg" alt="Contribution snake">
+</picture>
+
 <p align="center"><em>Somewhere beyond the sea.</em></p>
 <img src="./assets/waves.svg" width="100%" alt="">

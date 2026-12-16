@@ -14,11 +14,14 @@
 
 <img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="40%" alt="Profile views">
 
-<img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent**　Weixin Group · WeCom Agent
+<img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-dark.svg"><img src="./assets/guangzhou-light.svg" alt="Guangzhou" align="absmiddle" width="96"></picture><br>
+　　&nbsp;Weixin Group · WeCom Agent
 
-<img src="./assets/row-kwai-orange.svg" width="26" height="26" align="absmiddle" alt=""> **Kuaishou**　Commercial Performance Marketing Agent
+<img src="./assets/row-kwai-orange.svg" width="26" height="26" align="absmiddle" alt=""> **Kuaishou**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-dark.svg"><img src="./assets/beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
+　　&nbsp;Commercial Performance Marketing Agent
 
-<img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**　TikTok Social Inbox Backend
+<img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-dark.svg"><img src="./assets/beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
+　　&nbsp;TikTok Social Inbox Backend
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-open-source-dark.svg"><img src="./assets/title-open-source-light.svg" width="364" align="absmiddle" alt="Open Source Contributions"></picture>
 

@@ -12,7 +12,7 @@
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-dark.svg"><img src="./assets/title-experience-light.svg" width="364" align="absmiddle" alt="Internship Experience"></picture>
 
-<img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="45%" alt="Profile views">
+<img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="50%" alt="Profile views">
 
 <img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-dark.svg"><img src="./assets/guangzhou-light.svg" alt="Guangzhou" align="absmiddle" width="96"></picture><br>
 　　&nbsp;Weixin Group · WeCom Agent

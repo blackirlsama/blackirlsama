@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="38" viewBox="0 0 166 38">
+  <title>Tianjin University</title>
+  <rect x="1" y="2" width="164" height="34" rx="17" fill="#142631" stroke="#304858"/>
+  <g transform="translate(13 8) scale(.83)"><path d="M2 8l10-5 10 5-10 5z M6 11v6q6 4 12 0v-6 M22 8v7" fill="none" stroke="#4596aa" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g><text x="95" y="24" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#e4eef7">Tianjin University</text>
+</svg>

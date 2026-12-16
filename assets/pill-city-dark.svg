@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="38" viewBox="0 0 178 38">
+  <title>Guangzhou, China</title>
+  <rect x="1" y="2" width="176" height="34" rx="17" fill="#142631" stroke="#304858"/>
+  <g transform="translate(13 8) scale(.83)"><path d="M12 22S4.5 14.5 4.5 9A7.5 7.5 0 0 1 19.5 9Q19.5 14.5 12 22Z M15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none" stroke="#4596aa" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g><text x="101" y="24" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#e4eef7">Guangzhou, China</text>
+</svg>

@@ -5,7 +5,10 @@
 </picture>
 
 <p align="center">
-  <img src="./assets/campus.svg" width="18" height="21" align="absmiddle" alt=""> <strong>Tianjin&nbsp;University</strong> · Software&nbsp;Engineering · Class&nbsp;of&nbsp;2028　<img src="./assets/place.svg" width="18" height="21" align="absmiddle" alt=""> Guangzhou,&nbsp;China
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-school-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-school-dark.svg"><img width="166" height="38" src="./assets/pill-school-light.svg" alt="Tianjin University"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-major-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-major-dark.svg"><img width="175" height="38" src="./assets/pill-major-light.svg" alt="Software Engineering"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-year-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-year-dark.svg"><img width="124" height="38" src="./assets/pill-year-light.svg" alt="Class of 2028"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-city-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/pill-city-dark.svg"><img width="178" height="38" src="./assets/pill-city-light.svg" alt="Guangzhou, China"></picture>
 </p>
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-dark.svg"><img src="./assets/experience-light.svg" width="198" height="32" alt="Experience"></picture>

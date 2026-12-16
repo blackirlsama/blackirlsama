@@ -11,7 +11,7 @@
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-dark.svg"><img src="./assets/experience-light.svg" width="198" height="32" alt="Experience"></picture>
 
-<img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="31%" alt="Profile views">
+<img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="40%" alt="Profile views">
 
 <img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent**　Weixin Group · WeCom Agent
 
@@ -32,7 +32,7 @@
 <img src="./assets/row-wecom-color.svg" width="26" height="26" align="absmiddle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
 
 <p align="center">
-  <a href="mailto:799243133@qq.com">Email</a>　·　<a href="https://leetcode.cn/u/cheng-zi-re/">LeetCode</a>
+  <a href="mailto:799243133@qq.com"><img src="https://img.shields.io/badge/799243133%40qq.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a> <a href="https://leetcode.cn/u/cheng-zi-re/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetCode&amp;logoColor=white" alt="LeetCode"></a>
 </p>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/output/github-contribution-grid-snake.svg">

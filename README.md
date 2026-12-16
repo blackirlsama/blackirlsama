@@ -4,7 +4,6 @@
   <img width="100%" src="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/coastal-name-day.jpg" alt="Hanarokusho · 花緑青">
 </picture>
 
-<h3 align="center"><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28" height="28" align="absmiddle" alt="👋"> I'm currently focused on Agent.</h3>
 <p align="center">
   Tianjin University · Software Engineering · Class of 2028<br>
   Guangzhou, China

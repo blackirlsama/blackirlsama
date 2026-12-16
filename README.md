@@ -1,11 +1,13 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/horizon-day.jpg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/horizon-night.jpg">
   <img width="100%" src="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/horizon-day.jpg" alt="Hanarokusho · 花緑青">
 </picture>
+</p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/bio-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/bio-dark.svg"><img width="410" src="./assets/bio-light.svg" alt="Tianjin University · Software Engineering · Class of 2028 · Guangzhou, China"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/bio-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/bio-dark.svg"><img width="410" align="absmiddle" src="./assets/bio-light.svg" alt="Tianjin University · Software Engineering · Class of 2028 · Guangzhou, China"></picture>
 </p>
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-dark.svg"><img src="./assets/title-experience-light.svg" width="364" align="absmiddle" alt="Internship Experience"></picture>

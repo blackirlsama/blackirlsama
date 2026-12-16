@@ -9,7 +9,7 @@
   Guangzhou, China
 </p>
 
-## Experience
+## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/experience-dark.svg"><img src="./assets/experience-light.svg" width="198" height="32" alt="Experience"></picture>
 
 <img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="31%" alt="Profile views">
 
@@ -19,7 +19,7 @@
 
 <img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**　TikTok Social Inbox Backend
 
-## Open Source
+## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/open-source-dark.svg"><img src="./assets/open-source-light.svg" width="198" height="32" alt="Open Source"></picture>
 
 <img src="./DockerLogo.png" align="right" width="9%" alt="Docker">
 <img src="./IntellijLogo.png" align="right" width="9%" alt="IntelliJ IDEA">
@@ -40,6 +40,6 @@
   <img width="100%" src="https://raw.githubusercontent.com/blackirlsama/blackirlsama/output/github-contribution-grid-snake.svg" alt="Contribution snake">
 </picture>
 
-<p align="center"><em>Somewhere beyond the sea.</em></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/footer-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/footer-dark.svg"><img src="./assets/footer-light.svg" width="250" height="28" alt="Somewhere beyond the sea."></picture></p>
 
 <img src="./assets/waves.svg" width="100%" alt="">

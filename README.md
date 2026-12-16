@@ -24,9 +24,9 @@
 
 ## Open Source
 
-<img src="./assets/row-deer.svg" width="26" height="26" align="absmiddle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework · 2 merged PRs · 1 open PR
+<img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework · 2 merged PRs · 1 open PR
 
-<img src="./assets/row-qwen.svg" width="26" height="26" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal · 4 open PRs
+<img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal · 4 open PRs
 
 <img src="./assets/row-wecom-color.svg" width="26" height="26" align="absmiddle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
 

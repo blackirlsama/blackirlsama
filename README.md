@@ -13,6 +13,7 @@
 ## Experience
 
 <img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="31%" alt="Profile views">
+
 <img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent**　Weixin Group · WeCom Agent
 
 <img src="./assets/row-kwai-orange.svg" width="26" height="26" align="absmiddle" alt=""> **Kuaishou**　Commercial Performance Marketing Agent
@@ -24,6 +25,7 @@
 <img src="./DockerLogo.png" align="right" width="9%" alt="Docker">
 <img src="./IntellijLogo.png" align="right" width="9%" alt="IntelliJ IDEA">
 <img src="./VSCode.png" align="right" width="9%" alt="Visual Studio Code">
+
 <img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework · 2 merged PRs · 1 open PR
 
 <img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal · 4 open PRs
@@ -40,4 +42,5 @@
 </picture>
 
 <p align="center"><em>Somewhere beyond the sea.</em></p>
+
 <img src="./assets/waves.svg" width="100%" alt="">

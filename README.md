@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/education-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/education-dark.svg"><img src="./assets/education-light.svg" width="352" alt="Tianjin University · Software Engineering"></picture><br>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/education-wide-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/education-wide-dark.svg"><img src="./assets/education-wide-light.svg" width="380" alt="Tianjin University · Software Engineering"></picture><br>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/location-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/location-dark.svg"><img src="./assets/location-light.svg" width="288" alt="Class of 2028 · Guangzhou, China"></picture>
 </p>
 

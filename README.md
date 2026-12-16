@@ -12,26 +12,26 @@
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-experience-dark.svg"><img src="./assets/title-experience-light.svg" width="364" align="absmiddle" alt="Internship Experience"></picture>
 
-<img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="40%" alt="Profile views">
+<img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="45%" alt="Profile views">
 
-<img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent** <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-dark.svg"><img src="./assets/guangzhou-light.svg" alt="Guangzhou" align="absmiddle" width="85"></picture><br>
+<img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/guangzhou-dark.svg"><img src="./assets/guangzhou-light.svg" alt="Guangzhou" align="absmiddle" width="96"></picture><br>
 　　&nbsp;Weixin Group · WeCom Agent
 
-<img src="./assets/row-kwai-orange.svg" width="26" height="26" align="absmiddle" alt=""> **Kuaishou** <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-dark.svg"><img src="./assets/beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
+<img src="./assets/row-kwai-orange.svg" width="26" height="26" align="absmiddle" alt=""> **Kuaishou**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-dark.svg"><img src="./assets/beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
 　　&nbsp;Commercial Performance Marketing&nbsp;Agent
 
-<img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance** <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-dark.svg"><img src="./assets/beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
+<img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/beijing-dark.svg"><img src="./assets/beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
 　　&nbsp;TikTok Social Inbox Backend
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/title-open-source-dark.svg"><img src="./assets/title-open-source-light.svg" width="364" align="absmiddle" alt="Open Source Contributions"></picture>
 
-<img src="./DockerLogo.png" align="right" width="9%" alt="Docker">
-<img src="./IntellijLogo.png" align="right" width="9%" alt="IntelliJ IDEA">
-<img src="./VSCode.png" align="right" width="9%" alt="Visual Studio Code">
+<img src="./DockerLogo.png" align="right" width="15%" alt="Docker">
+<img src="./IntellijLogo.png" align="right" width="15%" alt="IntelliJ IDEA">
+<img src="./VSCode.png" align="right" width="15%" alt="Visual Studio Code">
 
-<img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework · 2 merged PRs · 1 open PR
+<img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework
 
-<img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal · 4 open PRs
+<img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal
 
 <img src="./assets/row-wecom-color.svg" width="26" height="26" align="absmiddle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
 

@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-night.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/signature-day.jpg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/signature-night.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/signature-day.jpg">
   <img src="./assets/signature-day.jpg" width="100%" alt="Hanarokusho · 花緑青 — Building agents, exploring the unknown.">
 </picture>
 
@@ -12,21 +12,21 @@
 
 ## Experience
 
-<img src="./assets/tencent.svg" width="19" align="absmiddle" alt=""> **Tencent**　Weixin Group · WeCom Agent
+<img src="./assets/tencent.svg" width="22" height="22" align="middle" alt=""> **Tencent**　Weixin Group · WeCom Agent
 
-<img src="./assets/kuaishou.svg" width="19" align="absmiddle" alt=""> **Kuaishou**　Commercial Performance Marketing Agent
+<img src="./assets/kuaishou.svg" width="22" height="22" align="middle" alt=""> **Kuaishou**　Commercial Performance Marketing Agent
 
-<img src="./assets/bytedance.svg" width="19" align="absmiddle" alt=""> **ByteDance**　TikTok Social Inbox Backend
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blackirlsama/blackirlsama/main/assets/tiktok-dark.svg"><img src="./assets/bytedance.svg" width="22" height="22" align="middle" alt=""></picture> **ByteDance**　TikTok Social Inbox Backend
 
-<img src="./assets/robot.svg" width="19" align="absmiddle" alt=""> **RoboMaster**　PeiYang Robot · Vision Team
+<img src="./assets/robot.svg" width="22" height="22" align="middle" alt=""> **RoboMaster**　PeiYang Robot · Vision Team
 
 ## Open Source
 
-<img src="./assets/deer.svg" width="19" align="absmiddle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework · 2 merged PRs · 1 open PR
+<img src="./assets/deer.svg" width="22" height="22" align="middle" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow)**　Multi-agent orchestration framework · 2 merged PRs · 1 open PR
 
-<img src="./assets/qwen.svg" width="19" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal · 4 open PRs
+<img src="./assets/qwen.svg" width="22" height="22" align="middle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)**　AI coding assistant for the terminal · 4 open PRs
 
-<img src="./assets/wecom.svg" width="19" align="absmiddle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
+<img src="./assets/wecom.svg" width="22" height="22" align="middle" alt=""> **[WeCom CLI](https://github.com/WecomTeam/wecom-cli)**　Command-line tools for WeCom
 
 ## Tech Stack
 

@@ -30,10 +30,6 @@
 
 <img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt="">&ensp;<a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3AHanaroku152" title="View my Qwen Code PRs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/project-qwen-code-dark.svg"><img src="./assets/type/project-qwen-code-light.svg" width="108" height="26" align="absmiddle" alt="Qwen Code"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/count-qwen-code-dark.svg"><img src="./assets/type/count-qwen-code-light.svg" width="60" height="26" align="absmiddle" alt="31k stars"></picture><br>　　&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/about-qwen-code-dark.svg"><img src="./assets/type/about-qwen-code-light.svg" width="280" height="26" align="absmiddle" alt="AI coding assistant for the terminal"></picture>
 
-<p align="left">
-  <a href="https://leetcode.cn/u/cheng-zi-re/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/leetcode-dark.svg"><img src="./assets/type/leetcode-light.svg" width="80" height="28" align="absmiddle" alt="LeetCode"></picture></a> <a href="mailto:799243133@qq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/mail-dark.svg"><img src="./assets/type/mail-light.svg" width="137" height="28" align="absmiddle" alt="799243133@qq.com"></picture></a>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/output/github-contribution-grid-snake.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/output/github-contribution-grid-snake-dark.svg">

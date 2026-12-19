@@ -27,13 +27,13 @@
 
 <img src="./assets/ai-row.svg" align="right" width="50%" alt="DeepSeek, GPT, Gemini, Claude and Qwen">
 
-<img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> <strong>DeerFlow</strong>&ensp;&emsp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-deer-flow.svg">&ensp;&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>
+<img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> <strong>DeerFlow</strong>&ensp;&emsp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-deer-flow.svg">&ensp;&emsp;&ensp;<a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>
 　　&nbsp;Multi-agent orchestration framework<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
-<img src="./assets/org-agentscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong>AgentScope</strong>&ensp;&emsp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-agentscope.svg">&ensp;&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>
+<img src="./assets/org-agentscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong>AgentScope</strong>&ensp;&emsp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-agentscope.svg">&ensp;&emsp;&ensp;<a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>
 　　&nbsp;Framework for building AI agents<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
-<img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> <strong>Qwen Code</strong>&ensp;&emsp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-qwen-code.svg">&ensp;&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>
+<img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> <strong>Qwen Code</strong>&ensp;&emsp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-qwen-code.svg">&ensp;&emsp;&ensp;<a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>
 　　&nbsp;AI coding assistant for the terminal<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
 <p align="left">

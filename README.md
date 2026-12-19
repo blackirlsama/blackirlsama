@@ -23,7 +23,7 @@
 <img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**  &emsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-bytedance-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-bytedance-dark.svg"><img src="./assets/pin-bytedance-light.svg" alt="Beijing" align="absmiddle" height="22"></picture><br>
 　　&nbsp;TikTok Social Inbox Backend<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-open-source-dark.svg"><img src="./assets/lucide-open-source-light.svg" width="364" align="absmiddle" alt="Open Source Contributions"></picture>
+## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/contributions-heading-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/contributions-heading-dark.svg"><img src="./assets/contributions-heading-light.svg" width="100%" align="absmiddle" alt="Open Source Contributions. Click a project name to explore my contributions"></picture>
 
 <img src="./assets/ai-row.svg" align="right" width="50%" alt="DeepSeek, GPT, Gemini, Claude and Qwen">
 

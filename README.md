@@ -27,11 +27,11 @@
 
 <img src="./assets/ai-five-light.png" align="right" width="50%" alt="DeepSeek, GPT, Gemini, Claude and Qwen">
 
-<p><img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></strong>&ensp;<a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>　　&nbsp;Multi-agent orchestration framework</p>
+<p><img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="https://img.shields.io/github/stars/bytedance/deer-flow?style=flat&amp;label=%E2%98%85&amp;labelColor=374151&amp;color=48677d"><br>　　&nbsp;Multi-agent orchestration framework</p>
 
-<p><img src="./assets/org-agentscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/agentscope-ai/agentscope">AgentScope</a></strong>&ensp;<a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>　　&nbsp;Framework for building AI agents</p>
+<p><img src="./assets/org-agentscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/agentscope-ai/agentscope">AgentScope</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="https://img.shields.io/github/stars/agentscope-ai/agentscope?style=flat&amp;label=%E2%98%85&amp;labelColor=374151&amp;color=48677d"><br>　　&nbsp;Framework for building AI agents</p>
 
-<p><img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></strong>&ensp;<a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3AHanaroku152">My PRs &#8599;</a><br>　　&nbsp;AI coding assistant for the terminal</p>
+<p><img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="https://img.shields.io/github/stars/QwenLM/qwen-code?style=flat&amp;label=%E2%98%85&amp;labelColor=374151&amp;color=48677d"><br>　　&nbsp;AI coding assistant for the terminal</p>
 
 <p align="left">
   <a href="https://leetcode.cn/u/cheng-zi-re/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetCode&amp;logoColor=white" alt="LeetCode"></a> <a href="mailto:799243133@qq.com"><img src="https://img.shields.io/badge/799243133%40qq.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>

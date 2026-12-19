@@ -15,26 +15,26 @@
 <img src="https://count.getloli.com/get/@blackirlsama?theme=moebooru&amp;scale=1.1" align="right" width="50%" alt="Profile views">
 
 <img src="./assets/row-wechat.svg" width="26" height="26" align="absmiddle" alt=""> **Tencent**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-guangzhou-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-guangzhou-dark.svg"><img src="./assets/pin-guangzhou-light.svg" alt="Guangzhou" align="absmiddle" width="96"></picture><br>
-　　&nbsp;Weixin Group · WeCom Agent
+　　&nbsp;Weixin Group · WeCom Agent<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
 <img src="./assets/row-kwai-orange.svg" width="26" height="26" align="absmiddle" alt=""> **Kuaishou**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-beijing-dark.svg"><img src="./assets/pin-beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
-　　&nbsp;Commercial Performance Marketing&nbsp;Agent
+　　&nbsp;Commercial Performance Marketing&nbsp;Agent<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
 <img src="./assets/row-tiktok-color.svg" width="26" height="26" align="absmiddle" alt=""> **ByteDance**  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-beijing-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/pin-beijing-dark.svg"><img src="./assets/pin-beijing-light.svg" alt="Beijing" align="absmiddle" width="66"></picture><br>
-　　&nbsp;TikTok Social Inbox Backend
+　　&nbsp;TikTok Social Inbox Backend<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/lucide-open-source-dark.svg"><img src="./assets/lucide-open-source-light.svg" width="364" align="absmiddle" alt="Open Source Contributions"></picture>
 
 <img src="./assets/ai-row.svg" align="right" width="50%" alt="DeepSeek, GPT, Gemini, Claude and Qwen">
 
-<img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AHanaroku152">DeerFlow</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/stars-deer-flow.svg"><br>
-　　&nbsp;Multi-agent orchestration framework
+<img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3AHanaroku152">DeerFlow</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-deer-flow.svg"><br>
+　　&nbsp;Multi-agent orchestration framework<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
-<img src="./assets/org-agentscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AHanaroku152">AgentScope</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/stars-agentscope.svg"><br>
-　　&nbsp;Framework for building AI agents
+<img src="./assets/org-agentscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AHanaroku152">AgentScope</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-agentscope.svg"><br>
+　　&nbsp;Framework for building AI agents<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
-<img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3AHanaroku152">Qwen Code</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/stars-qwen-code.svg"><br>
-　　&nbsp;AI coding assistant for the terminal
+<img src="./assets/org-QwenLM.svg" width="26" height="26" align="absmiddle" alt=""> <strong><a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3AHanaroku152">Qwen Code</a></strong>&ensp;<img align="absmiddle" height="18" alt="GitHub stars" src="./assets/gold-stars-qwen-code.svg"><br>
+　　&nbsp;AI coding assistant for the terminal<img src="./assets/row-space.svg" width="1" height="26" align="absmiddle" alt="">
 
 <p align="left">
   <a href="https://leetcode.cn/u/cheng-zi-re/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetCode&amp;logoColor=white" alt="LeetCode"></a> <a href="mailto:799243133@qq.com"><img src="https://img.shields.io/badge/799243133%40qq.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>

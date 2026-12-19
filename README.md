@@ -22,7 +22,7 @@
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/contributions-heading-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/contributions-heading-dark.svg"><img src="./assets/type/contributions-heading-light.svg" width="100%" align="absmiddle" alt="Open Source Contributions. Click a project name to explore my contributions"></picture>
 
-<img src="./assets/ai-row.svg" align="right" width="50%" alt="DeepSeek, GPT, Gemini, Claude and Qwen">
+<img src="./assets/ai-six.svg" align="right" width="50%" alt="Claude, GPT, Gemini, DeepSeek, Qwen and Doubao">
 
 <img src="./assets/org-bytedance.svg" width="26" height="26" align="absmiddle" alt="">&ensp;<a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+involves%3AHanaroku152" title="View my DeerFlow PRs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/project-deer-flow-dark.svg"><img src="./assets/type/project-deer-flow-light.svg" width="108" height="26" align="absmiddle" alt="DeerFlow"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/count-deer-flow-dark.svg"><img src="./assets/type/count-deer-flow-light.svg" width="60" height="26" align="absmiddle" alt="87k stars"></picture><br>　　&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/about-deer-flow-dark.svg"><img src="./assets/type/about-deer-flow-light.svg" width="280" height="26" align="absmiddle" alt="Multi-agent orchestration framework"></picture>
 

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/pin-bio-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/pin-bio-dark.svg"><img width="410" align="absmiddle" src="./assets/type/pin-bio-light.svg" alt="Tianjin University · Software Engineering · Class of 2028 · Guangzhou, China"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/pin-bio-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/pin-bio-dark.svg"><img width="410" align="absmiddle" src="./assets/type/pin-bio-light.svg" alt="Tianjin University · Software Engineering · Class of 2028 · Guangzhou, China · welcome to connect with me"></picture>
 </p>
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/lucide-experience-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanaroku152/Hanaroku152/main/assets/type/lucide-experience-dark.svg"><img src="./assets/type/lucide-experience-light.svg" width="364" align="absmiddle" alt="Internship Experience"></picture>
